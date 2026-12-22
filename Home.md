@@ -4,6 +4,10 @@ CC: Wicked is a fork of [CC: Tweaked](https://github.com/cc-tweaked/CC-Tweaked),
 
 This wiki documents what makes CC:W different. For the Lua API itself, the upstream (CC:T) documentation at [tweaked.cc](https://tweaked.cc/) still applies, except where noted here.
 
+## WARNING
+
+Since it's a WIP and vibecoded mod, expect things to break! Don't use this at production!
+
 ## Differences from CC: Tweaked
 
 - [Differences](Differences) — robots instead of turtles, no advanced variants, new recipes, native tool sets, and more.
