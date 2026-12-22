@@ -1,8 +1,8 @@
 # CC: Wicked
 
-CC: Wicked is an AI-assisted fork of [CC: Tweaked](https://github.com/cc-tweaked/CC-Tweaked), itself a fork of ComputerCraft. It adds programmable computers and robots to Minecraft, which can be programmed in Lua.
+CC: Wicked is a fork of [CC: Tweaked](https://github.com/cc-tweaked/CC-Tweaked), itself a fork of ComputerCraft. It adds programmable computers and robots to Minecraft, which can be programmed in Lua. CC:W was initially vibe-coded with tools like Muse.ai (acting as planner and orchestrator) and OpenCode (mainly with GPT 6.3 Astra).
 
-This wiki documents what makes Wicked different. For the Lua API itself, the upstream documentation at [tweaked.cc](https://tweaked.cc/) still applies, except where noted here.
+This wiki documents what makes CC:W different. For the Lua API itself, the upstream (CC:T) documentation at [tweaked.cc](https://tweaked.cc/) still applies, except where noted here.
 
 ## Differences from CC: Tweaked
 
