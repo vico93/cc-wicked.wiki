@@ -4,7 +4,7 @@ CC: Wicked started as a port of CC: Tweaked to Minecraft 26.4.1, then diverged o
 
 ## Robots, not turtles
 
-Turtles are called **robots** in every language (Robô in Portuguese). Internal ids still say `turtle` — only display names changed.
+Turtles are called **robots** in every language. Internal ids still say `turtle` — only display names changed.
 
 ## No advanced variants
 
@@ -28,4 +28,4 @@ Damage scales with the tool's vanilla attack damage.
 
 - Parrots dance near a disk drive playing a record, like they do near jukeboxes.
 - REI is the supported recipe viewer; JEI support was removed.
-- Upstream publishing, Crowdin and CI infrastructure were removed; this is a personal fork, developed with AI assistance.
+- Upstream publishing, Crowdin and CI infrastructure were removed; this isn't aiming to be a "production" fork, and was developed mostly for personal purposes.
