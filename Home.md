@@ -12,8 +12,13 @@ Since it's a WIP and vibecoded mod, expect things to break! Don't use this at pr
 
 - [Differences](Differences) â€” robots instead of turtles, no advanced variants, new recipes, native tool sets, and more.
 
+## Releases
+
+- [1.130.0](Release-1.130.0) — first public release: robots, no advanced variants, turtle.use().
+
 ## Links
 
 - [Source code](https://github.com/vico93/cc-wicked)
 - [Upstream CC: Tweaked](https://github.com/cc-tweaked/CC-Tweaked)
 - [Lua API documentation (upstream)](https://tweaked.cc/)
+
