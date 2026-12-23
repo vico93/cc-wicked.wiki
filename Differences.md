@@ -30,7 +30,9 @@ Computers and robots can keep their own chunk loaded, controlled by two server c
 
 ## Weapon upgrades and entity detection
 
-Robots can equip a bow, crossbow, mace, spears (copper to netherite), trident (melee) and shears. Ranged actions use an options table: `turtle.use({ side = "right", power = 1, elevation = 15 })`, with ammunition from the selected slot only; the crossbow loads on one `use()` and fires on the next, and `getEquippedLeft()`/`getEquippedRight()` report its `charged` state. `turtle.detectEntity([range])` (plus `Up`/`Down`, up to 16 blocks) returns `true, { name, distance, isPlayer, tamed }` or `false`, so guard robots can tell players and tamed wolves from hostiles.
+Robots can equip a bow, crossbow, mace, spears (copper to netherite), trident and shears. Ranged actions use an options table: `turtle.use({ side = "right", power = 1, elevation = 15 })`, with ammunition from the selected slot only; the crossbow loads on one `use()` and fires on the next, and `getEquippedLeft()`/`getEquippedRight()` report its `charged` state. `turtle.detectEntity([range])` (plus `Up`/`Down`, up to 16 blocks) returns `true, { name, distance, isPlayer, tamed }` or `false`, so guard robots can tell players and tamed wolves from hostiles.
+
+Robots throw tridents with `turtle.use()` (aim with the options table elevation). Loyalty tridents return to the robot, re-equipping into the original side or falling back to inventory/drop; Riptide is rejected.
 
 ## Other changes
 
