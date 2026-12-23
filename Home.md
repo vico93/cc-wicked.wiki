@@ -10,14 +10,14 @@ Since it's a WIP and vibecoded mod, expect things to break! Don't use this at pr
 
 ## Differences from CC: Tweaked
 
-- [Differences](Differences) â€” robots instead of turtles, no advanced variants, new recipes, native tool sets, and more.
+- [Differences](Differences): robots instead of turtles, no advanced variants, new recipes, native tool sets, and more.
 
 ## Releases
 
-- [1.132.0](Release-1.132.0) - trident throwing with Loyalty.
-- [1.131.0](Release-1.131.0) - vanilla weapon upgrades and turtle.detectEntity().
-- [1.130.1](Release-1.130.1) - opt-in chunk loading for computers and robots.
-- [1.130.0](Release-1.130.0) — first public release: robots, no advanced variants, turtle.use().
+- [1.132.0](Release-1.132.0): trident throwing with Loyalty.
+- [1.131.0](Release-1.131.0): vanilla weapon upgrades and turtle.detectEntity().
+- [1.130.1](Release-1.130.1): opt-in chunk loading for computers and robots.
+- [1.130.0](Release-1.130.0): first public release: robots, no advanced variants, turtle.use().
 
 ## Links
 
