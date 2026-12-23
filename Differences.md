@@ -28,6 +28,10 @@ Damage scales with the tool's vanilla attack damage.
 
 Computers and robots can keep their own chunk loaded, controlled by two server config options, both off by default: `computer.chunk_loading` (normal block computers only; command computers are excluded) and `turtle.chunk_loading` (robots). Activation is lazy: a device in an unloaded chunk starts forcing it once that chunk loads for any reason, and devices already forcing chunks before a restart come back loaded with the server. With both options off, behaviour matches CC: Tweaked.
 
+## Weapon upgrades and entity detection
+
+Robots can equip a bow, crossbow, mace, spears (copper to netherite), trident (melee) and shears. Ranged actions use an options table: `turtle.use({ side = "right", power = 1, elevation = 15 })`, with ammunition from the selected slot only; the crossbow loads on one `use()` and fires on the next, and `getEquippedLeft()`/`getEquippedRight()` report its `charged` state. `turtle.detectEntity([range])` (plus `Up`/`Down`, up to 16 blocks) returns `true, { name, distance, isPlayer, tamed }` or `false`, so guard robots can tell players and tamed wolves from hostiles.
+
 ## Other changes
 
 - Parrots dance near a disk drive playing a record, like they do near jukeboxes.
