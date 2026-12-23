@@ -14,6 +14,7 @@ Since it's a WIP and vibecoded mod, expect things to break! Don't use this at pr
 
 ## Releases
 
+- [1.130.1](Release-1.130.1) - opt-in chunk loading for computers and robots.
 - [1.130.0](Release-1.130.0) — first public release: robots, no advanced variants, turtle.use().
 
 ## Links

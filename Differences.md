@@ -24,6 +24,10 @@ Damage scales with the tool's vanilla attack damage.
 
 `turtle.use()`, `turtle.useUp()` and `turtle.useDown()` perform a right-click action, separate from `dig()` which now only breaks blocks. A shovel robot makes grass paths with `use()` and breaks grass blocks with `dig()` — no more ambiguity. The optional side argument accepts `"left"`, `"right"`, or `"inventory"` (use the selected inventory item). `place()` still exists and falls back to using the item when it cannot be placed.
 
+## Opt-in chunk loading
+
+Computers and robots can keep their own chunk loaded, controlled by two server config options, both off by default: `computer.chunk_loading` (normal block computers only; command computers are excluded) and `turtle.chunk_loading` (robots). Activation is lazy: a device in an unloaded chunk starts forcing it once that chunk loads for any reason, and devices already forcing chunks before a restart come back loaded with the server. With both options off, behaviour matches CC: Tweaked.
+
 ## Other changes
 
 - Parrots dance near a disk drive playing a record, like they do near jukeboxes.
